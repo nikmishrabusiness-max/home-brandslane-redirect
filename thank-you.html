@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brandslane has moved to www.brandslane.co</title>
+<link rel="canonical" href="https://www.brandslane.co/thank-you">
+<script>
+/* home.brandslane.co retired: send every URL to the same path on www, keeping the query string
+   (Calendly booking details on /thank-you) and the #anchor. */
+(function () {
+  var p = location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+  if (p.length > 1) p = p.replace(/\/+$/, '');
+  location.replace('https://www.brandslane.co' + p + location.search + location.hash);
+})();
+</script>
+<meta http-equiv="refresh" content="0; url=https://www.brandslane.co/thank-you">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;color:#222}</style>
+</head>
+<body>
+<p>Brandslane has moved to <a href="https://www.brandslane.co/thank-you">www.brandslane.co/thank-you</a></p>
+</body>
+</html>
